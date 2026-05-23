@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator & Counter | Pushpita Das</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Utility Dashboard</h1>
+    <p>Calculator &amp; Counter Application</p>
+  </header>
+
+  <main class="dashboard">
+
+    <!-- CALCULATOR -->
+    <section class="card" id="calculator-card">
+      <h2>Calculator</h2>
+      <div class="display">
+        <span id="expression"></span>
+        <span id="result">0</span>
+      </div>
+      <div class="buttons">
+        <button class="btn span2 clear" onclick="clearAll()">AC</button>
+        <button class="btn clear" onclick="deleteLast()">⌫</button>
+        <button class="btn operator" onclick="appendVal('/')">÷</button>
+
+        <button class="btn" onclick="appendVal('7')">7</button>
+        <button class="btn" onclick="appendVal('8')">8</button>
+        <button class="btn" onclick="appendVal('9')">9</button>
+        <button class="btn operator" onclick="appendVal('*')">×</button>
+
+        <button class="btn" onclick="appendVal('4')">4</button>
+        <button class="btn" onclick="appendVal('5')">5</button>
+        <button class="btn" onclick="appendVal('6')">6</button>
+        <button class="btn operator" onclick="appendVal('-')">−</button>
+
+        <button class="btn" onclick="appendVal('1')">1</button>
+        <button class="btn" onclick="appendVal('2')">2</button>
+        <button class="btn" onclick="appendVal('3')">3</button>
+        <button class="btn operator" onclick="appendVal('+')">+</button>
+
+        <button class="btn span2" onclick="appendVal('0')">0</button>
+        <button class="btn" onclick="appendVal('.')">.</button>
+        <button class="btn equals" onclick="calculate()">=</button>
+      </div>
+    </section>
+
+    <!-- COUNTER -->
+    <section class="card" id="counter-card">
+      <h2>Counter</h2>
+      <div class="counter-display">
+        <span id="counter-value">0</span>
+      </div>
+      <div class="counter-buttons">
+        <button class="btn decrement" onclick="changeCount(-1)">− Decrement</button>
+        <button class="btn reset-btn" onclick="resetCount()">Reset</button>
+        <button class="btn increment" onclick="changeCount(1)">+ Increment</button>
+      </div>
+      <p class="counter-note" id="counter-note">Click to start counting</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Pushpita Das &nbsp;|&nbsp; ID: 0222420005101160 &nbsp;|&nbsp; CSE, Premier University</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
